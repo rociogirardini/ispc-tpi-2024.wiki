@@ -7,11 +7,11 @@ DATA HUMAN´S, se rige en términos legales, por el siguiente contrato constitut
 
 ## CONTRATO CONSTITUTIVO:
 
-Entre los señores Joaquin Dorgnach (DNI 45.704.025), Rocio Girardini (DNI 41.280.222), Carolina Aranque (DNI ), Lucas Ryser (DNI 44.346.194), Emanuel Guaraz (DNI 38.276.061), Nicolas Allende (DNI 35.871.057) se conviene celebrar el presente contrato de constitución de sociedad colectiva, que se regirá de acuerdo a lo normado por ley y a las siguientes cláusulas y condiciones que se estipulan a continuación:
+Entre los señores Joaquin Dorgnach (DNI 45.704.025), Rocio Girardini (DNI 41.280.222), Carolina Aranque (DNI 30.721.217 ), Lucas Ryser (DNI 44.346.194), Emanuel Guaraz (DNI 38.276.061), Nicolas Allende (DNI 35.871.057) se conviene celebrar el presente contrato de constitución de sociedad colectiva, que se regirá de acuerdo a lo normado por ley y a las siguientes cláusulas y condiciones que se estipulan a continuación:
 
 **Clausula 1:** DENOMINACIÓN: La sociedad colectiva se denominará DATA HUMAN´S s.c (Sociedad Colectiva), con domicilio legal en la calle Independencia Nº 361, piso 4, oficina 5, de Córdoba Capital, de la pcia. de Córdoba.
 
-**Clausula 2:** OBJETO: La sociedad tendrá como objeto: el desarrollo de Software y Bases de Datos, orientada a la organización y asistencia, de los departamentos de Recursos Humanos de las empresas. Para tal fin los socios podrán ejecutar los actos tendientes al cumplimiento del objeto social, como ser:
+**Clausula 2:** OBJETO: La sociedad tendrá como objeto: el desarrollo y mantenimiento de Software y Bases de Datos, orientada a la organización y asistencia, de los departamentos de Recursos Humanos de las empresas. Para tal fin los socios podrán ejecutar los actos tendientes al cumplimiento del objeto social, como ser:
 a) Adquirir, enajenar, arrendar, permutar, ceder a cualquier título bienes muebles o inmuebles;
 b) Tomar y dar préstamos de dinero garantizados o no con derechos reales, prendas o fianzas personales;
 c) Registrar, ceder, inscribir, transferir o arrendar marcas y patentes;
@@ -61,6 +61,7 @@ De acuerdo al Contrato Constitutivo de Sociedad, es requisito indispensable, par
 # RESPUESTA N° 3
 
 En el caso de que alguno de los integrantes no haya realizado el trámite de matriculación, a nivel provincial, (Ley 7642), le corresponderá una pena por multas en dinero que oscilarán entre diez (10)  y quinientas (500) veces, el valor del derecho a inscripción a la matrícula. 
+De acuerdo a nuestro contrato clausula 3. No podrá ser socio de no estar matriculado. 
 
 ---
 
