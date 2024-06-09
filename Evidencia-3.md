@@ -59,5 +59,5 @@ Para implementar nuestra seguridad de acuerdo con la ley 25.326, hay que seguir 
 
 RESPUESTA 6
 
-Si un usuario nos denuncia y recurre a la Ley 25.326, el mismo está ejerciendo sus derechos para proteger su información personal. Nuestra empresa debe demostrar y garantizar que cumplimos con todas las obligaciones legales en protección de datos, utilizando políticas de privacidad y seguridad, obteniendo consentimientos informados, implementando medidas de seguridad adecuadas, gestionando correctamente los incidentes y colaborando con las autoridades. De esta manera, la empresa puede respaldarse jurídicamente y mostrar su compromiso con la protección de los datos personales.
+Si un usuario nos denuncia y recurre a la Ley 25.326, el mismo está ejerciendo sus derechos para proteger su información personal. Nuestra empresa debe demostrar y garantizar que cumplimos con todas las obligaciones legales en protección de datos, utilizando políticas de privacidad y seguridad, obteniendo consentimientos informados, implementando medidas de seguridad adecuadas, gestionando correctamente los incidentes y colaborando con las autoridades. De esta manera, la empresa puede respaldarse jurídicamente y mostrar nuestro compromiso con la protección de los datos personales.
 
